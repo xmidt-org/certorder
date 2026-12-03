@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/certorder instead.
 module github.com/xmidt-org/certorder
 
 go 1.24.2
